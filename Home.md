@@ -36,8 +36,11 @@ To load / save a config, you can simply do :
 
 ```java
 Config config = new Config();
-config.loadConfig();// loads config or default
-config.saveConfig();// save eventual default
+config.loadConfig();// loads config or default (if nothing specified, this will load the "config.yml" file)
+config.saveConfig();// save eventual default (if nothing specified, this will save the "config.yml" file)
+
+config.loadConfig("otherFile.yml");// loads config or default
+config.saveConfig("otherFile.yml");// save eventual default
 ```
 
 You can re-save the config at any point
