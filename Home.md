@@ -49,7 +49,7 @@ You can re-save the config at any point
 
 This attribute is used to mark an AnnotationConfig class. It has the following optionnal parameters:
 
-- header: The header to add at the beginning of the file. It currently only supports single line comment
+- header: The header to add at the beginning of the file. Now supports multi-line comments
 
 ## ConfigField
 
